@@ -14,17 +14,31 @@ DeepSeek Harness is currently in _developer preview_ and is iterating rapidly. *
 
 ### Run from `npm`
 
-Install `Node.js`, then run:
+Install [Node.js](https://nodejs.org) `^22.19.0` or `>=24.0.0`, then verify the version:
+
+```sh
+node -v
+```
+
+Run the Web UI:
 
 ```sh
 npx @deepseek-ai/dsh web
 ```
 
-The command starts the Web UI, served at `http://127.0.0.1:3080` by default. See [Web UI guide](docs/user/guide/index.md).
+The command starts the Web UI, served at `http://127.0.0.1:3080` by default. See the [Web UI guide](docs/user/guide/index.md) for the first-run steps (add a DeepSeek API key and choose a workspace).
+
+`dsh` also ships additional CLI modes; see [`apps/cli/README.md`](apps/cli/README.md) for the full command reference.
 
 ### Run from source
 
-To run from a repository checkout:
+To run from a repository checkout, you also need [pnpm](https://pnpm.io) (the repository is managed with `pnpm`). Install it via [Corepack](https://nodejs.org/api/corepack.html) (bundled with Node.js):
+
+```sh
+corepack enable
+```
+
+Then:
 
 ```sh
 git clone https://github.com/deepseek-ai/deepseek-harness.git

@@ -14,17 +14,31 @@ DeepSeek Harness 目前处于 _开发者预览_ 阶段，正在快速迭代。**
 
 ### 通过 `npm` 运行
 
-安装 `Node.js`，然后运行：
+安装 [Node.js](https://nodejs.org) `^22.19.0` 或 `>=24.0.0`，然后检查版本：
+
+```sh
+node -v
+```
+
+启动 Web UI：
 
 ```sh
 npx @deepseek-ai/dsh web
 ```
 
-该命令会启动 Web UI，默认地址为 `http://127.0.0.1:3080`。详见 [Web UI 指南](docs/user/guide/index.md)。
+该命令会启动 Web UI，默认地址为 `http://127.0.0.1:3080`。首次使用时请参阅 [Web UI 指南](docs/user/guide/index.md)（添加 DeepSeek API Key 并选择工作区）。
+
+`dsh` 还提供其他 CLI 模式，完整的命令参考见 [`apps/cli/README.md`](apps/cli/README.md)。
 
 ### 从源码运行
 
-如需从仓库源码运行：
+如需从仓库源码运行，还需要 [pnpm](https://pnpm.io)（本仓库使用 `pnpm` 管理）。可通过随 Node.js 一起安装的 [Corepack](https://nodejs.org/api/corepack.html) 启用：
+
+```sh
+corepack enable
+```
+
+然后：
 
 ```sh
 git clone https://github.com/deepseek-ai/deepseek-harness.git
